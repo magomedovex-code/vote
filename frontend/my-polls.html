@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои опросы — Голосовалка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">V</span>
+            Голосовалка
+        </a>
+
+        <nav>
+            <a href="index.html" class="header-link">Все опросы</a>
+            <a href="create.html" class="header-link">Создать опрос</a>
+            <a href="login.html" class="header-link" id="loginLink">Войти</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="hero">
+
+            <h1>Мои опросы</h1>
+
+            <p>Здесь находятся все опросы, которые вы создали</p>
+
+            <a href="create.html" class="auth-button">
+                + Создать опрос
+            </a>
+
+        </section>
+
+
+        <section class="polls-section">
+
+            <div id="pollsList" class="polls-list">
+
+                <p>Загрузка опросов...</p>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message" style="display: none;">
+                Вы ещё не создали ни одного опроса
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/my-polls.js"></script>
+
+</body>
+
+</html>

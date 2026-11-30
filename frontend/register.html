@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — Голосовалка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">V</span>
+            Голосовалка
+        </a>
+
+        <a href="index.html" class="header-link">На главную</a>
+    </header>
+
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-icon">V</div>
+
+            <h1>Создать аккаунт</h1>
+            <p>Зарегистрируйтесь, чтобы создавать опросы и голосовать</p>
+
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Введите имя"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Введите email"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Минимум 6 символов"
+                        required
+                    >
+                </div>
+
+
+                <p id="error" class="error"></p>
+
+                <button type="submit" class="auth-button">
+                    Зарегистрироваться
+                </button>
+
+            </form>
+
+
+            <div class="auth-bottom">
+                Уже есть аккаунт?
+                <a href="login.html">Войти</a>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>

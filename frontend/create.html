@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создать опрос — Голосовалка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">V</span>
+            Голосовалка
+        </a>
+
+        <nav>
+            <a href="index.html" class="header-link">Все опросы</a>
+            <a href="my-polls.html" class="header-link">Мои опросы</a>
+        </nav>
+
+    </header>
+
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-icon">+</div>
+
+            <h1>Создать опрос</h1>
+            <p>Задайте вопрос и добавьте варианты ответа</p>
+
+
+            <form id="createForm">
+
+                <div class="form-group">
+                    <label for="question">Вопрос</label>
+
+                    <input
+                        type="text"
+                        id="question"
+                        placeholder="Например: Какой язык программирования лучше?"
+                        minlength="3"
+                        maxlength="200"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="description">Описание</label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Дополнительная информация (необязательно)"
+                    ></textarea>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="category">Категория</label>
+
+                    <select id="category" required>
+
+                        <option value="school">Учёба</option>
+                        <option value="games">Игры</option>
+                        <option value="sport">Спорт</option>
+                        <option value="music">Музыка</option>
+                        <option value="movies">Фильмы</option>
+                        <option value="food">Еда</option>
+                        <option value="other">Другое</option>
+
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Варианты ответа</label>
+
+                    <div id="optionsContainer">
+
+                        <input
+                            type="text"
+                            class="option-input"
+                            placeholder="Вариант 1"
+                            maxlength="100"
+                            required
+                        >
+
+                        <input
+                            type="text"
+                            class="option-input"
+                            placeholder="Вариант 2"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+                    <button type="button" id="addOptionBtn">
+                        + Добавить вариант
+                    </button>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="closesInHours">
+                        Закрыть опрос через (часов)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="closesInHours"
+                        placeholder="Например: 24"
+                        min="1"
+                        max="168"
+                    >
+
+                    <small>Оставьте пустым, если опрос не должен закрываться автоматически.</small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <input type="checkbox" id="multipleChoice">
+                        Разрешить выбирать несколько вариантов
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="isAnonymous" checked>
+                        Анонимный опрос
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="hideResults">
+                        Скрыть результаты до голосования
+                    </label>
+
+                </div>
+
+
+                <p id="error" class="error"></p>
+
+
+                <button type="submit" class="auth-button">
+                    Создать опрос
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/create.js"></script>
+
+</body>
+
+</html>

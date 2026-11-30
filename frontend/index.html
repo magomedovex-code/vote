@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Голосовалка — Создавай опросы и голосуй</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">V</span>
+            Голосовалка
+        </a>
+
+        <nav>
+            <a href="index.html" class="header-link">Все опросы</a>
+            <a href="my-polls.html" class="header-link">Мои опросы</a>
+            <a href="login.html" class="header-link">Войти</a>
+            <a href="create.html" class="auth-button">Создать опрос</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Главный экран -->
+    <main>
+
+        <section class="hero">
+
+            <h1>Каждый голос имеет значение</h1>
+
+            <p>
+                Создавайте опросы, делитесь мнением
+                и узнавайте, что думают другие.
+            </p>
+
+            <!-- Поиск -->
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Найти интересующий опрос..."
+                >
+
+                <button class="auth-button" id="searchBtn">
+                    Найти
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Список опросов -->
+        <section class="container">
+
+            <!-- Категории -->
+            <div class="categories">
+
+                <button class="category active" data-category="">
+                    Все
+                </button>
+
+                <button class="category" data-category="school">
+                    Учёба
+                </button>
+
+                <button class="category" data-category="games">
+                    Игры
+                </button>
+
+                <button class="category" data-category="sport">
+                    Спорт
+                </button>
+
+                <button class="category" data-category="music">
+                    Музыка
+                </button>
+
+                <button class="category" data-category="movies">
+                    Фильмы
+                </button>
+
+                <button class="category" data-category="food">
+                    Еда
+                </button>
+
+                <button class="category" data-category="other">
+                    Другое
+                </button>
+
+            </div>
+
+
+            <!-- Сортировка -->
+            <div class="sort-container">
+
+                <select id="sort">
+
+                    <option value="new">Сначала новые</option>
+                    <option value="popular">Популярные</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Опросы -->
+            <div id="pollsList" class="polls-list">
+
+                <p>Загрузка опросов...</p>
+
+            </div>
+
+
+            <!-- Если опросов нет -->
+            <p id="emptyMessage" class="empty-message" style="display: none;">
+                Опросы не найдены
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,636 @@
+
+/* =========================
+   ОСНОВА
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8fc;
+    color: #20202a;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================
+   ШАПКА
+========================= */
+
+.header {
+    width: 100%;
+    height: 76px;
+    padding: 0 8%;
+    background: white;
+    border-bottom: 1px solid #eeeeF3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 21px;
+    font-weight: bold;
+    color: #20202a;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    background: #7055e8;
+    color: white;
+    border-radius: 11px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.header-link {
+    color: #666675;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.header-link:hover {
+    color: #7055e8;
+}
+
+
+/* =========================
+   КНОПКИ
+========================= */
+
+button,
+.auth-button {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #7055e8;
+    color: white;
+
+    padding: 14px 22px;
+    border: none;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.auth-button:hover {
+    background: #5d42d5;
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================
+   ГЛАВНАЯ СТРАНИЦА
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 55px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    color: #777786;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   КОНТЕЙНЕРЫ
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px 60px;
+}
+
+.polls-section {
+    margin-top: 25px;
+}
+
+
+/* =========================
+   ПОИСК
+========================= */
+
+.search-container {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 18px;
+    border: 1px solid #e5e5ed;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    font-size: 14px;
+}
+
+.search-container input:focus {
+    border-color: #7055e8;
+}
+
+
+/* =========================
+   КАТЕГОРИИ
+========================= */
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.category {
+    background: white;
+    border: 1px solid #e8e8ef;
+    color: #666675;
+
+    padding: 10px 17px;
+    border-radius: 30px;
+
+    font-size: 13px;
+}
+
+.category:hover,
+.category.active {
+    background: #7055e8;
+    color: white;
+    border-color: #7055e8;
+}
+
+
+/* =========================
+   СОРТИРОВКА
+========================= */
+
+.sort-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.sort-container select {
+    padding: 11px 15px;
+    border: 1px solid #e5e5ed;
+    border-radius: 9px;
+    background: white;
+    outline: none;
+}
+
+
+/* =========================
+   СПИСОК ОПРОСОВ
+========================= */
+
+.polls-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.poll-card {
+    background: white;
+    border: 1px solid #eeeeF3;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.poll-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(30, 20, 70, 0.06);
+}
+
+.poll-card h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 18px 0 10px;
+}
+
+.poll-card p {
+    color: #777786;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.poll-card-header,
+.poll-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.poll-card-header {
+    font-size: 12px;
+    color: #777786;
+}
+
+.poll-card-footer {
+    margin-top: 22px;
+    font-size: 13px;
+    color: #777786;
+}
+
+.poll-card-footer a {
+    color: #7055e8;
+    font-weight: bold;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 50px 20px;
+    color: #888899;
+}
+
+
+/* =========================
+   ВХОД И РЕГИСТРАЦИЯ
+========================= */
+
+.auth-container {
+    min-height: calc(100vh - 76px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+
+    background: white;
+    padding: 38px;
+
+    border: 1px solid #eeeeF3;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 40px rgba(30, 20, 70, 0.04);
+}
+
+.auth-icon {
+    width: 48px;
+    height: 48px;
+
+    background: #7055e8;
+    color: white;
+
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    margin: 0 auto 22px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.auth-card > p {
+    text-align: center;
+    color: #888899;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+
+/* =========================
+   ФОРМЫ
+========================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input:not([type="checkbox"]),
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #e5e5ed;
+    border-radius: 9px;
+
+    background: white;
+    outline: none;
+
+    font-size: 14px;
+    color: #20202a;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #7055e8;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group small {
+    display: block;
+    color: #888899;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   ЧЕКБОКСЫ
+========================= */
+
+.form-group label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-weight: normal;
+    font-size: 14px;
+    margin-bottom: 14px;
+
+    cursor: pointer;
+}
+
+.form-group input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #7055e8;
+}
+
+
+/* =========================
+   ОШИБКИ
+========================= */
+
+.error {
+    color: #e34d5b;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+
+/* =========================
+   НИЖНЯЯ ЧАСТЬ ФОРМЫ
+========================= */
+
+.auth-card .auth-button {
+    width: 100%;
+}
+
+.auth-bottom {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #888899;
+}
+
+.auth-bottom a {
+    color: #7055e8;
+    font-weight: bold;
+}
+
+
+/* =========================
+   ВАРИАНТЫ ОТВЕТА
+========================= */
+
+.poll-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.poll-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px;
+    background: #faf9ff;
+
+    border: 1px solid #e9e5fa;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.poll-option:hover {
+    border-color: #7055e8;
+    background: #f5f2ff;
+}
+
+.poll-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #7055e8;
+}
+
+.poll-option span {
+    font-size: 14px;
+}
+
+
+/* =========================
+   РЕЗУЛЬТАТЫ
+========================= */
+
+.result-item {
+    margin: 20px 0;
+}
+
+.result-item p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.result-bar {
+    width: 100%;
+    height: 10px;
+    background: #eeeeF5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.result-progress {
+    height: 100%;
+    background: #7055e8;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+
+/* =========================
+   ДОБАВЛЕНИЕ ВАРИАНТОВ
+========================= */
+
+#optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#addOptionBtn {
+    margin-top: 12px;
+    background: transparent;
+    border: none;
+    color: #7055e8;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#addOptionBtn:hover {
+    color: #5035c5;
+}
+
+
+/* =========================
+   АДАПТИВНОСТЬ
+========================= */
+
+@media (max-width: 900px) {
+
+    .polls-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        padding: 0 4%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        height: auto;
+        min-height: 70px;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .header-link {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 50px 20px 35px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .polls-list {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-card {
+        padding: 28px 22px;
+    }
+
+    .auth-card h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        padding: 0 18px 40px;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-container .auth-button {
+        width: 100%;
+    }
+
+}
